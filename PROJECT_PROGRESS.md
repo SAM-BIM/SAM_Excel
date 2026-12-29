@@ -1,5 +1,14 @@
 # Project Progress - SAM_Excel (2026-Q4)
 
+## Q4 release merged into master (SAM_Excel#12) - 2026-12-29
+
+- **PR/status:** [SAM_Excel#12](https://github.com/SAM-BIM/SAM_Excel/pull/12) merged into `master` at `3bffc51c11edb3269dee4b5e540d9e2684086573` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`e3b77ca44a2a646bb05583177cd44f0c2331f90a`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Excel/actions/runs/52542494753).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_Excel#10 merged as `32c8e0a63f8fd45c10bbba15fea873b18a4b7ac2` (merge commit pinned to approved head `4efb02835e7beac97e6efa9fc4f6881100d7c3d4`; base `sow/2026-Q4` `e6bea8c74c5335582e40027a58405dac23b98c39`; validated content `de96fa200004a43971b14c5fbb99ea124ec59c2d`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
